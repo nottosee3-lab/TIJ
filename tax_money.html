@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Where Does Tax Money Actually Go? | The Insight Journal</title>
-  <meta name="description" content="Where does tax money actually go? An examination of India's taxation system, government revenue, GST and citizens' perspectives by Dakshaya Chaudhary.">
+  <meta name="description" content="An exploration of India's taxation system, government revenue, GST, public expenditure and citizens' perspectives by Dakshaya Chaudhary.">
 
   <meta name="theme-color" content="#f7f4ed">
 
@@ -181,6 +181,11 @@
       font-weight: 700;
     }
 
+    .article-body ol {
+      padding-left: 25px;
+      margin: 0 0 23px;
+    }
+
     .tax-list {
       margin: 18px 0 25px;
       padding: 17px 22px;
@@ -197,30 +202,93 @@
       margin-bottom: 0;
     }
 
+    /* Government expenditure breakdown */
+
+    .expenditure-card {
+      margin: 22px 0 30px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: 4px;
+    }
+
+    .expenditure-card h3 {
+      margin: 0 0 5px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+    }
+
+    .chart-caption {
+      margin-bottom: 22px !important;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .expense-row {
+      margin-bottom: 17px;
+    }
+
+    .expense-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .expense-label strong {
+      white-space: nowrap;
+      color: var(--accent);
+    }
+
+    .expense-track {
+      height: 9px;
+      overflow: hidden;
+      background: var(--soft);
+      border-radius: 20px;
+    }
+
+    .expense-fill {
+      height: 100%;
+      background: #557d9a;
+      border-radius: 20px;
+    }
+
+    .chart-source {
+      margin: 20px 0 0 !important;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.6;
+    }
+
+    .source-note {
+      margin: 25px 0;
+      padding: 20px;
+      background: #eee9df;
+      border-left: 4px solid #a33a2b;
+      line-height: 1.7;
+    }
+
+    .source-note p {
+      margin: 8px 0;
+      color: #555;
+    }
+
+    .source-note a {
+      color: #a33a2b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
     .article-footer {
       margin-top: 48px;
       padding-top: 24px;
       border-top: 1px solid var(--line);
     }
-
-.source-note {
-  margin: 25px 0;
-  padding: 20px;
-  background: #eee9df;
-  border-left: 4px solid #a33a2b;
-  line-height: 1.7;
-}
-
-.source-note p {
-  margin: 8px 0;
-  color: #555;
-}
-
-.source-note a {
-  color: #a33a2b;
-  font-weight: bold;
-  text-decoration: none;
-}
 
     .footer-label {
       margin-bottom: 12px;
@@ -281,9 +349,15 @@
       .byline {
         gap: 5px 12px;
       }
+
+      .expenditure-card {
+        padding: 16px;
+      }
+
+      .expense-label {
+        font-size: 0.82rem;
+      }
     }
-
-
   </style>
 </head>
 
@@ -299,10 +373,13 @@
   <main class="article-wrap">
 
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a> / <a href="/articles.html">Articles</a> / Economy
+      <a href="/">Home</a> /
+      <a href="/articles.html">Articles</a> /
+      Economy
     </nav>
 
     <article>
+
       <header>
         <span class="category">Economy &amp; Public Finance</span>
 
@@ -322,21 +399,28 @@
       <div class="article-body">
 
         <p>
-          Tax money is a common predator who hunts for middle-class society brutally. A common question that must have arose into the mind of any citizen whether the individual is a taxpayer or not is “Where does our tax money actually go?”.
+          Tax money is a common predator who hunts for middle-class society brutally.
+          A common question that must have arose into the mind of any citizen whether
+          the individual is a taxpayer or not is “Where does our tax money actually go?”.
         </p>
 
         <p>
-          India ranks 10th in highest taxed countries but reports show that only 6%-7% file taxes but the marker drops when it comes to real tax paying, only 1.5%-2% pays. And rest 30%-40% doesn’t pay even a rupee. India has numerous of taxes and a common tax which is almost applied to every good even on a pencil sharpener is Goods Service Tax(GST).
+          India ranks 10th in highest taxed countries but reports show that only
+          6%-7% file taxes but the marker drops when it comes to real tax paying.
+          India has numerous of taxes and a common tax which is almost applied to
+          every good even on a pencil sharpener is Goods Service Tax(GST).
         </p>
 
         <p>
-          Before understanding “Where does tax money actually go?” We must dive into how government earns taxes.
+          Before understanding “Where does tax money actually go?” We must dive
+          into how government earns taxes.
         </p>
 
         <h2>Income Tax Regimes</h2>
 
         <p>
-          India basically receives 21% of money by income tax which opens our gate to the tax regime, there are 2 types of regimes
+          India basically receives 21% of money by income tax which opens our gate
+          to the tax regime, there are 2 types of regimes
         </p>
 
         <ol>
@@ -368,13 +452,16 @@
         </div>
 
         <p>
-          One thing that can be analysed from above is that the slabs got widen and covers more sections and gives a relief on the middle- class.
+          One thing that can be analysed from above is that the slabs got widen
+          and covers more sections and gives a relief on the middle- class.
         </p>
 
         <h2>Main Earnings</h2>
 
         <p>
-          A report which is published every year on the India Budget Portal’s Budget At A Glance section which states the ways from which government earns money. Some top-most sections of earning are-:
+          A report which is published every year on the India Budget Portal’s
+          Budget At A Glance section which states the ways from which government
+          earns money. Some top-most sections of earning are-:
         </p>
 
         <div class="tax-list">
@@ -391,17 +478,31 @@
         <h2>Income Tax</h2>
 
         <p>
-          Income Tax is second major part of earning by government, official reports says that only 6-7% file income tax. A question which comes to our mind when we hear this is “Why so low?”, because 40% of India is in agricultural field which is non taxable under Section10(1) of Income Tax Act.
+          Income Tax is second major part of earning by government, official reports
+          says that only 6-7% file income tax. A question which comes to our mind
+          when we hear this is “Why so low?”, according to the Periodic Labour
+          Force Survey (PLFS) Annual Report 2025, agriculture accounted for 43%
+          of India's employment. Qualifying agricultural income is exempt from
+          income tax under Section 10(1) of the Income-tax Act, 1961. However,
+          this exemption does not automatically apply to every source of income
+          earned by a farmer.
         </p>
 
         <p>
-          Secondly, these 6-7% are on records only because of the Tax Deducted at Source (TDS) in corporate world. If this did not existed then maybe the marker would have dropped to 1-2% in which only 0.1% would have been filing proper taxes.
+          Secondly, these 6-7% are on records only because of the Tax Deducted
+          at Source (TDS) in corporate world. If this did not existed then maybe
+          the marker would have dropped.
         </p>
 
         <h2>The Twist</h2>
 
         <p>
-          The numbers of 6-7% is only for the ones who are crossing the NIL slabs, as 60% of Indians do file Income Tax Returns but these are NIL returns. The first slab was invented in 1922 under British Raj which was earning above 2000 will be tax free with valuation it would sit somewhere near to 85 LPA in today’s time. Then the slabs got evolved as shown below-:
+          The numbers of 6-7% is only for the ones who are crossing the NIL slabs,
+          as approximately 4.90 crore of Indians do file Income Tax Returns but
+          these are NIL returns. The first slab was invented in 1922 under
+          British Raj which was earning above 2000 will be tax free with valuation
+          it would sit somewhere near to 85 LPA in today’s time. Then the slabs
+          got evolved as shown below-:
         </p>
 
         <div class="tax-list">
@@ -414,7 +515,9 @@
         <h2>Goods Service Tax</h2>
 
         <p>
-          Goods Service Tax is the fourth major part of income of government, approximately 95% of the products in our country get taxed. Even on the smallest thing like a ₹10 chocolate is taxed.
+          Goods Service Tax is the fourth major part of income of government,
+          approximately 95% of the products in our country get taxed. Even on
+          the smallest thing like a ₹10 chocolate is taxed.
         </p>
 
         <p>
@@ -423,13 +526,16 @@
 
         <div class="tax-list">
           <p>0%: Exempt / Nil-Rated</p>
-          <p>12%: Concessional Merit Rate</p>
-          <p>18%: Standard Bulk Rate</p>
-          <p>28%: Luxury &amp; De-Merit Tax</p>
+          <p>5%: Merit Rate</p>
+          <p>18%: Standard Rate</p>
+          <p>40%: Special De-Merit Tax</p>
         </div>
 
         <p>
-          Exempt category includes basic necessities like dairy staples and all. Merit category includes packaged dairy, groceries and personal hygiene products. Standard category includes electronics. Luxury category includes tobacco products etc.
+          Exempt category includes basic necessities like dairy staples and all.
+          Merit category includes packaged dairy, groceries and personal hygiene
+          products. Standard category includes electronics. Luxury category
+          includes tobacco products etc.
         </p>
 
         <h2>Common Misconception</h2>
@@ -437,7 +543,9 @@
         <h3>Farmers Taxation-:</h3>
 
         <p>
-          Some people believe that Farmers do pay tax which is False. As under Section 10(1) of Income Tax Act it states that no tax will be applied to farmers till they do not reach the exemption.
+          Some people believe that Farmers do pay tax which is False. As under
+          Section 10(1) of Income Tax Act it states that no tax will be applied
+          to farmers till they do not reach the exemption.
         </p>
 
         <h2>Human Perspective</h2>
@@ -445,42 +553,209 @@
         <h3>Anshuruti</h3>
 
         <p>
-          According to her the money goes to public exchequer. She says that “Since, the number of the taxpayers in the country doesn’t commensurate with the expenses of the country, it could be going a lot of places.” Her views about allotted budget to the education sector were quite concerning and states uncertainty.
+          According to her the money goes to public exchequer. She says that
+          “Since, the number of the taxpayers in the country doesn’t commensurate
+          with the expenses of the country, it could be going a lot of places.”
+          Her views about allotted budget to the education sector were quite
+          concerning and states uncertainty.
         </p>
 
         <h3>Anonymous</h3>
 
         <p>
-          He was uncertain education advantage and points corruption. He states that a country with no taxes would be a chaos rather than a peace.
+          He was uncertain education advantage and points corruption. He states
+          that a country with no taxes would be a chaos rather than a peace.
+        </p>
+
+        <h2>Where Does the Money Go?</h2>
+
+        <p>
+          Understanding how the government earns money is only half of the picture.
+          The other half lies in understanding how it spends that money.
+        </p>
+
+        <p>
+          According to the Union Budget 2026–27’s Rupee Goes To chart, the largest
+          share of expenditure, approximately 22%, is allocated to the states’
+          share of taxes. Another 20% goes towards interest payments on government
+          borrowings. Central Sector Schemes account for 17%, while defence
+          accounts for 11%.
+        </p>
+
+        <div class="expenditure-card">
+
+          <h3>Where Does Every Rupee Go?</h3>
+
+          <p class="chart-caption">
+            Union Budget 2026–27 · Estimated expenditure distribution
+          </p>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>States' share of taxes</span>
+              <strong>22%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:22%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Interest payments</span>
+              <strong>20%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:20%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Central Sector Schemes</span>
+              <strong>17%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:17%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Defence</span>
+              <strong>11%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:11%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Centrally Sponsored Schemes</span>
+              <strong>8%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:8%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Finance Commission and other transfers</span>
+              <strong>7%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:7%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Other expenditure</span>
+              <strong>7%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:7%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Major subsidies</span>
+              <strong>6%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:6%"></div>
+            </div>
+          </div>
+
+          <div class="expense-row">
+            <div class="expense-label">
+              <span>Civil pensions</span>
+              <strong>2%</strong>
+            </div>
+            <div class="expense-track">
+              <div class="expense-fill" style="width:2%"></div>
+            </div>
+          </div>
+
+          <p class="chart-source">
+            Source: Union Budget 2026–27, Government of India,
+            Budget at a Glance, "Rupee Goes To" chart.
+          </p>
+
+        </div>
+
+        <p>
+          Other allocations include Centrally Sponsored Schemes (8%), Finance
+          Commission and other transfers (7%), major subsidies (6%), civil
+          pensions (2%) and other expenditure (7%).
+        </p>
+
+        <p>
+          These figures show that government expenditure is not limited to
+          visible public services such as education, healthcare and infrastructure.
+          A substantial part also goes towards fulfilling financial obligations,
+          transferring resources to states and implementing government schemes.
+        </p>
+
+        <p>
+          It is important to remember that these are Budget Estimates for
+          2026–27, not the final amounts actually spent. The figures also
+          describe the Union Government’s budget, rather than the combined
+          expenditure of every state and local government.
+        </p>
+
+        <p>
+          The allocation of money, however, raises another important question:
+          how effectively are these funds converted into public services
+          and measurable outcomes?
         </p>
 
         <h2>Conclusion</h2>
 
         <p>
-          Taxation is not merely about collecting money from citizens; it is about using those contributions to build and maintain a nation. From education and healthcare to infrastructure and defence, public expenditure affects almost every aspect of our lives. However, the real question is not just how much the government collects, but how effectively it utilises those resources.
+          Taxation is not merely about collecting money from citizens; it is
+          about using those contributions to build and maintain a nation.
+          From education and healthcare to infrastructure and defence, public
+          expenditure affects almost every aspect of our lives. However, the
+          real question is not just how much the government collects, but how
+          effectively it utilises those resources.
         </p>
 
         <p>
-          The human perspectives highlight two important sides of taxation: its necessity for maintaining a functioning country and the concerns surrounding transparency, allocation and corruption. Citizens may have different opinions, but they share an interest in knowing whether their contributions are being put to meaningful use.
+          The human perspectives highlight two important sides of taxation:
+          its necessity for maintaining a functioning country and the concerns
+          surrounding transparency, allocation and corruption. Citizens may
+          have different opinions, but they share an interest in knowing
+          whether their contributions are being put to meaningful use.
         </p>
 
         <p>
-          Ultimately, paying taxes should not be viewed merely as a financial obligation. It should also come with accountability from those responsible for spending public money. After all, tax revenue belongs to the public, and the public deserves transparency about how it is spent.
+          Ultimately, paying taxes should not be viewed merely as a financial
+          obligation. It should also come with accountability from those
+          responsible for spending public money. After all, tax revenue
+          belongs to the public, and the public deserves transparency about
+          how it is spent.
         </p>
 
       </div>
-<div class="source-note">
-  <strong>Transparency & Fact-Checking</strong>
-  <p>
-    Want to examine the evidence behind this article?
-    Read our Public Source & Fact-Check Sheet.
-  </p>
-  <a href="tax_money_source.pdf" target="_blank" rel="noopener">
-    View Source & Fact-Check Sheet →
-  </a>
-</div>
+
+      <div class="source-note">
+        <strong>Transparency &amp; Fact-Checking</strong>
+        <p>
+          Want to examine the evidence behind this article?
+          Read our Public Source &amp; Fact-Check Sheet.
+        </p>
+        <a href="tax_money_source.pdf" target="_blank" rel="noopener">
+          View Source &amp; Fact-Check Sheet →
+        </a>
+      </div>
+
       <footer class="article-footer">
         <div class="footer-label">Continue reading</div>
+
         Explore more reporting and analysis from The Insight Journal.
 
         <br>
@@ -489,6 +764,7 @@
           &larr; More from The Insight Journal
         </a>
       </footer>
+
     </article>
 
   </main>
@@ -499,5 +775,6 @@
     </p>
     <p><a href="/">Return to homepage</a></p>
   </footer>
+
 </body>
 </html>

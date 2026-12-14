@@ -140,54 +140,12 @@
     footer a {
       color: #a33a2b;
     }
-    /* THEME TOGGLE */
-.theme-toggle {
-  position: fixed;
-  top: 18px;
-  right: 22px;
-  z-index: 9999;
-  width: 42px;
-  height: 42px;
-  border: 1px solid #c9c2b5;
-  border-radius: 50%;
-  background: #f7f4ed;
-  color: #000000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: 0.25s;
-}
-
-body.dark-mode .theme-toggle {
-  background: #303533;
-  color: #ffffff;
-  border-color: #555b57;
-}
-
-@media (max-width: 600px) {
-  .theme-toggle {
-    top: 12px;
-    right: 12px;
-    width: 38px;
-    height: 38px;
-  }
-}
+  
   </style>
 </head>
 
 <body>
-<button class="theme-toggle" id="themeToggle"
-        aria-label="Switch colour theme"
-        title="Switch light/dark mode">
-  <svg id="themeIcon" viewBox="0 0 24 24"
-       width="21" height="21" fill="none"
-       stroke="currentColor" stroke-width="2"
-       stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5
-             8.5 8.5 0 1 0 20.5 15.5Z"/>
-  </svg>
-</button>
+
   <header>
     <a class="brand" href="/">THE INSIGHT JOURNAL</a>
     <a href="/">← Back to homepage</a>
@@ -253,47 +211,6 @@ body.dark-mode .theme-toggle {
     © The Insight Journal · Independent student journalism<br>
     <a href="/">Visit our homepage</a>
   </footer>
-<script>
-(function () {
-  const toggle = document.getElementById("themeToggle");
-  const icon = document.getElementById("themeIcon");
 
-  const moon = `
-    <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5
-             8.5 8.5 0 1 0 20.5 15.5Z"/>
-  `;
-
-  const sun = `
-    <circle cx="12" cy="12" r="4"/>
-    <path d="M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42
-             M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2
-             M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42"/>
-  `;
-
-  if (localStorage.getItem("tij-theme") === "dark") {
-    document.body.classList.add("dark-mode");
-  }
-
-  function updateIcon() {
-    const isDark = document.body.classList.contains("dark-mode");
-    icon.innerHTML = isDark ? sun : moon;
-    toggle.setAttribute("aria-label",
-      isDark ? "Switch to light mode" : "Switch to dark mode");
-  }
-
-  updateIcon();
-
-  toggle.addEventListener("click", function () {
-    document.body.classList.toggle("dark-mode");
-
-    localStorage.setItem(
-      "tij-theme",
-      document.body.classList.contains("dark-mode") ? "dark" : "light"
-    );
-
-    updateIcon();
-  });
-})();
-</script>
 </body>
 </html>

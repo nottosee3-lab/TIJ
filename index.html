@@ -583,6 +583,94 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+    
+/* DARK MODE TOGGLE */
+.theme-toggle {
+  position: fixed;
+  top: 18px;
+  right: 22px;
+  z-index: 9999;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #c9c2b5;
+  border-radius: 50%;
+  background: #f7f4ed;
+  color: #292929;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 21px;
+  transition: background 0.25s, color 0.25s, border 0.25s;
+}
+
+.theme-toggle:hover {
+  border-color: #a33a2b;
+}
+
+/* DARK MODE COLOURS */
+body.dark-mode {
+  background: #202322 !important;
+  color: #e9e5dc !important;
+}
+
+body.dark-mode .theme-toggle {
+  background: #303533;
+  color: #f7f4ed;
+  border-color: #555b57;
+}
+
+/* Common text and surface elements */
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode main,
+body.dark-mode article,
+body.dark-mode section,
+body.dark-mode footer,
+body.dark-mode .container,
+body.dark-mode .card,
+body.dark-mode .article-card {
+  background-color: #202322;
+  color: #e9e5dc;
+}
+
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span {
+  color: inherit;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4 {
+  color: #f7f4ed;
+}
+
+body.dark-mode a {
+  color: #d77b6d;
+}
+
+body.dark-mode hr {
+  border-color: #494e4a;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background: #303533;
+  color: #f7f4ed;
+  border-color: #555b57;
+}
+
+@media (max-width: 600px) {
+  .theme-toggle {
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+  }
+}
+
   </style>
 </head>
 
@@ -608,6 +696,15 @@
         <a href="about.html">About</a>
         <a href="#standards">Our standards</a>
       </nav>
+        
+<button class="theme-toggle" id="themeToggle"
+        aria-label="Switch colour theme"
+        title="Switch light/dark mode">
+  ☾
+</button>
+
+
+
     </div>
   </header>
 
@@ -894,5 +991,37 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+  
+<script>
+(function () {
+  const toggle = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("tij-theme");
+
+  if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+  }
+
+  function updateIcon() {
+    const isDark = document.body.classList.contains("dark-mode");
+    toggle.textContent = isDark ? "☀" : "☾";
+    toggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+  }
+
+  updateIcon();
+
+  toggle.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    const isDark = document.body.classList.contains("dark-mode");
+    localStorage.setItem("tij-theme", isDark ? "dark" : "light");
+
+    updateIcon();
+  });
+})();
+</script>
+
 </body>
 </html>

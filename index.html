@@ -670,6 +670,10 @@ body.dark-mode textarea {
     height: 38px;
   }
 }
+   .theme-toggle {
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+} 
 
   </style>
 </head>
@@ -1003,7 +1007,7 @@ body.dark-mode textarea {
 
   function updateIcon() {
     const isDark = document.body.classList.contains("dark-mode");
-    toggle.textContent = isDark ? "☀" : "☾";
+    toggle.textContent = isDark ? "☼" : "☾";
     toggle.setAttribute(
       "aria-label",
       isDark ? "Switch to light mode" : "Switch to dark mode"

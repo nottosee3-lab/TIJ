@@ -674,6 +674,13 @@ body.dark-mode textarea {
   color: #ffffff;
   font-family: Arial, sans-serif;
 } 
+    .theme-toggle {
+  color: #000000;
+}
+
+body.dark-mode .theme-toggle {
+  color: #ffffff;
+}
 
   </style>
 </head>
@@ -700,16 +707,16 @@ body.dark-mode textarea {
         <a href="about.html">About</a>
         <a href="#standards">Our standards</a>
       </nav>
-        
-<button class="theme-toggle" id="themeToggle"
+  <button class="theme-toggle" id="themeToggle"
         aria-label="Switch colour theme"
         title="Switch light/dark mode">
-  ☾
-</button>
-
-
-
-    </div>
+  <svg id="themeIcon" viewBox="0 0 24 24" width="21" height="21"
+       fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5
+             8.5 8.5 0 1 0 20.5 15.5Z"/>
+  </svg>
+</button> </div>
   </header>
 
   <main>
@@ -999,19 +1006,29 @@ body.dark-mode textarea {
 <script>
 (function () {
   const toggle = document.getElementById("themeToggle");
-  const savedTheme = localStorage.getItem("tij-theme");
+  const icon = document.getElementById("themeIcon");
 
-  if (savedTheme === "dark") {
+  const moon = `
+    <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5
+             8.5 8.5 0 1 0 20.5 15.5Z"/>
+  `;
+
+  const sun = `
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42
+             M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2
+             M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42"/>
+  `;
+
+  if (localStorage.getItem("tij-theme") === "dark") {
     document.body.classList.add("dark-mode");
   }
 
   function updateIcon() {
     const isDark = document.body.classList.contains("dark-mode");
-    toggle.textContent = isDark ? "☼" : "☾";
-    toggle.setAttribute(
-      "aria-label",
-      isDark ? "Switch to light mode" : "Switch to dark mode"
-    );
+    icon.innerHTML = isDark ? sun : moon;
+    toggle.setAttribute("aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode");
   }
 
   updateIcon();
@@ -1019,13 +1036,15 @@ body.dark-mode textarea {
   toggle.addEventListener("click", function () {
     document.body.classList.toggle("dark-mode");
 
-    const isDark = document.body.classList.contains("dark-mode");
-    localStorage.setItem("tij-theme", isDark ? "dark" : "light");
+    localStorage.setItem(
+      "tij-theme",
+      document.body.classList.contains("dark-mode") ? "dark" : "light"
+    );
 
     updateIcon();
   });
 })();
 </script>
-
+  
 </body>
 </html>
